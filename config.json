@@ -1,0 +1,51 @@
+{
+  "stock_pool": {
+    "index_pool": ["000001", "399001", "399006"],
+    "custom_stocks": ["600519", "000858", "002594", "600036", "000001", "300750", "002475", "601888", "000651", "300015"],
+    "market_cap_min": 5000000000,
+    "market_cap_max": 200000000000
+  },
+  "predictor": {
+    "lookback_days": 180,
+    "prediction_days": 20,
+    "min_confidence": 0.5,
+    "model_type": "transformer",
+    "include_policy": true,
+    "sequence_length": 30
+  },
+  "screener": {
+    "max_stocks": 10,
+    "min_score": 0.2,
+    "sort_by": "prediction_confidence",
+    "filters": {
+      "volume_surge": 1.0,
+      "rsi_range": [20, 80],
+      "pe_max": 100,
+      "price_max": 30.0
+    },
+    "weights": {
+      "technical": 0.4,
+      "trend": 0.3,
+      "volume": 0.2,
+      "pattern": 0.1,
+      "policy": 0.15,
+      "sentiment": 0.15
+    }
+  },
+  "notification": {
+    "enabled": true,
+    "group_id": "oc_7c6ce0fcce1b880f709cdc6d2d2b06a6",
+    "notify_time": "08:50",
+    "summary_only": false
+  },
+  "trading": {
+    "market_open": "09:30",
+    "market_close": "15:00",
+    "simulate": true,
+    "initial_capital": 100000
+  },
+  "data": {
+    "cache_days": 30,
+    "update_interval": 3600
+  }
+}

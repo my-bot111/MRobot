@@ -1,0 +1,23 @@
+# 数据获取
+akshare>=1.13.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 技术指标
+# talib>=0.4.28  # 需要编译安装，暂时注释掉
+
+# 机器学习
+scikit-learn>=1.3.0
+# xgboost>=2.0.0  # 暂时注释，先使用sklearn
+# torch>=2.0.0  # 可选，用于深度学习模型
+
+# 可视化
+# matplotlib>=3.7.0  # 可选
+# seaborn>=0.12.0  # 可选
+
+# 工具库
+requests>=2.31.0
+python-dotenv>=1.0.0
+schedule>=1.2.0
+loguru>=0.7.0
+tqdm>=4.66.0

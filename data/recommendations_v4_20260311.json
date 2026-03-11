@@ -1,0 +1,96 @@
+[
+  {
+    "stock_code": "000001",
+    "score": 1.0,
+    "base_score": 1.0,
+    "reasons": [
+      "RSI处于低位(37.7)",
+      "MACD向上",
+      "MACD加速向上",
+      "股价在均线上方",
+      "OBV向上",
+      "MACD金叉"
+    ],
+    "current_price": 10.81,
+    "price_change": 0.0046,
+    "volume_ratio": 1.0116836742010624,
+    "rsi": 37.70491803278695,
+    "recommendation": "强烈推荐 ⭐⭐⭐⭐⭐",
+    "policy_impact": {
+      "has_policy": false,
+      "score": 0.0,
+      "type": "无政策影响",
+      "policies": []
+    },
+    "sentiment": {
+      "has_sentiment": false,
+      "score": 0.0,
+      "type": "无舆情数据",
+      "details": []
+    },
+    "prediction": {
+      "prediction": "up",
+      "confidence": 0.9522814557898913,
+      "signal": "buy",
+      "prediction_days": 20,
+      "model_info": {
+        "lookback_days": 180,
+        "prediction_days": 20,
+        "include_policy": true
+      }
+    },
+    "month_trend": {
+      "trend": "震荡整理",
+      "change_pct": -0.27675276752766936,
+      "max_price": 11.09,
+      "min_price": 10.71,
+      "volatility": 3.505535055350544
+    }
+  },
+  {
+    "stock_code": "300015",
+    "score": 1.0,
+    "base_score": 1.0,
+    "reasons": [
+      "RSI处于低位(41.2)",
+      "KDJ低位金叉",
+      "股价在均线上方",
+      "OBV向上"
+    ],
+    "current_price": 10.34,
+    "price_change": 0.0078000000000000005,
+    "volume_ratio": 0.9629513577334787,
+    "rsi": 41.17647058823529,
+    "recommendation": "强烈推荐 ⭐⭐⭐⭐⭐",
+    "policy_impact": {
+      "has_policy": false,
+      "score": 0.0,
+      "type": "无政策影响",
+      "policies": []
+    },
+    "sentiment": {
+      "has_sentiment": false,
+      "score": 0.0,
+      "type": "无舆情数据",
+      "details": []
+    },
+    "prediction": {
+      "prediction": "down",
+      "confidence": 3.000423064419584e-05,
+      "signal": "hold",
+      "prediction_days": 20,
+      "model_info": {
+        "lookback_days": 180,
+        "prediction_days": 20,
+        "include_policy": true
+      }
+    },
+    "month_trend": {
+      "trend": "弱势下跌",
+      "change_pct": -6.340579710144921,
+      "max_price": 11.51,
+      "min_price": 10.15,
+      "volatility": 12.318840579710141
+    }
+  }
+]

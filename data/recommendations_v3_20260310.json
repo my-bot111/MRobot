@@ -1,0 +1,445 @@
+[
+  {
+    "stock_code": "300750",
+    "score": 1.0,
+    "base_score": 1.0,
+    "reasons": [
+      "MACD向上",
+      "MACD加速向上",
+      "股价在均线上方",
+      "放量(1.6倍)",
+      "OBV向上",
+      "MACD金叉"
+    ],
+    "current_price": 376.3,
+    "price_change": 0.0526,
+    "volume_ratio": 1.5897628218503919,
+    "rsi": 50.26051132921362,
+    "recommendation": "强烈推荐 ⭐⭐⭐⭐⭐",
+    "policy_impact": {
+      "has_policy": false,
+      "score": 0.0,
+      "type": "无政策影响",
+      "policies": []
+    },
+    "sentiment": {
+      "has_sentiment": false,
+      "score": 0.0,
+      "type": "无舆情数据",
+      "details": []
+    },
+    "prediction": {
+      "prediction": "down",
+      "confidence": 0.9992671608924866,
+      "probabilities": [
+        0.9992671608924866,
+        0.0007328108767978847
+      ],
+      "signal": "sell"
+    },
+    "month_trend": {
+      "trend": "强势上涨",
+      "change_pct": 8.160156362277595,
+      "max_price": 376.3,
+      "min_price": 338.9,
+      "volatility": 10.749906585036369
+    }
+  },
+  {
+    "stock_code": "000651",
+    "score": 1.0,
+    "base_score": 1.0,
+    "reasons": [
+      "RSI处于低位(37.5)",
+      "MACD向上",
+      "MACD加速向上",
+      "股价在均线上方",
+      "OBV向上",
+      "MACD金叉"
+    ],
+    "current_price": 37.74,
+    "price_change": 0.011000000000000001,
+    "volume_ratio": 0.9368813521076502,
+    "rsi": 37.54512635379071,
+    "recommendation": "强烈推荐 ⭐⭐⭐⭐⭐",
+    "policy_impact": {
+      "has_policy": false,
+      "score": 0.0,
+      "type": "无政策影响",
+      "policies": []
+    },
+    "sentiment": {
+      "has_sentiment": false,
+      "score": 0.0,
+      "type": "无舆情数据",
+      "details": []
+    },
+    "prediction": {
+      "prediction": "down",
+      "confidence": 0.9991304278373718,
+      "probabilities": [
+        0.9991304278373718,
+        0.0008696437580510974
+      ],
+      "signal": "sell"
+    },
+    "month_trend": {
+      "trend": "温和下跌",
+      "change_pct": -1.6162669447340916,
+      "max_price": 38.92,
+      "min_price": 36.89,
+      "volatility": 5.291970802919711
+    }
+  },
+  {
+    "stock_code": "300015",
+    "score": 1.0,
+    "base_score": 1.0,
+    "reasons": [
+      "RSI处于低位(41.2)",
+      "KDJ低位金叉",
+      "股价在均线上方",
+      "OBV向上"
+    ],
+    "current_price": 10.34,
+    "price_change": 0.0078000000000000005,
+    "volume_ratio": 0.9629513577334787,
+    "rsi": 41.17647058823529,
+    "recommendation": "强烈推荐 ⭐⭐⭐⭐⭐",
+    "policy_impact": {
+      "has_policy": false,
+      "score": 0.0,
+      "type": "无政策影响",
+      "policies": []
+    },
+    "sentiment": {
+      "has_sentiment": false,
+      "score": 0.0,
+      "type": "无舆情数据",
+      "details": []
+    },
+    "prediction": {
+      "prediction": "down",
+      "confidence": 0.9990143775939941,
+      "probabilities": [
+        0.9990143775939941,
+        0.0009855986572802067
+      ],
+      "signal": "sell"
+    },
+    "month_trend": {
+      "trend": "弱势下跌",
+      "change_pct": -6.340579710144921,
+      "max_price": 11.51,
+      "min_price": 10.15,
+      "volatility": 12.318840579710141
+    }
+  },
+  {
+    "stock_code": "002475",
+    "score": 1.0,
+    "base_score": 1.0,
+    "reasons": [
+      "RSI处于低位(45.5)",
+      "股价在均线上方",
+      "放量(1.6倍)",
+      "OBV向上"
+    ],
+    "current_price": 49.39,
+    "price_change": 0.0622,
+    "volume_ratio": 1.583537855766904,
+    "rsi": 45.47826086956521,
+    "recommendation": "强烈推荐 ⭐⭐⭐⭐⭐",
+    "policy_impact": {
+      "has_policy": false,
+      "score": 0.0,
+      "type": "无政策影响",
+      "policies": []
+    },
+    "sentiment": {
+      "has_sentiment": false,
+      "score": 0.0,
+      "type": "无舆情数据",
+      "details": []
+    },
+    "prediction": {
+      "prediction": "down",
+      "confidence": 0.9989965558052063,
+      "probabilities": [
+        0.9989965558052063,
+        0.001003423472866416
+      ],
+      "signal": "sell"
+    },
+    "month_trend": {
+      "trend": "弱势下跌",
+      "change_pct": -5.852077773541747,
+      "max_price": 52.46,
+      "min_price": 46.28,
+      "volatility": 11.780404117422798
+    }
+  },
+  {
+    "stock_code": "600036",
+    "score": 1.0,
+    "base_score": 1.0,
+    "reasons": [
+      "MACD向上",
+      "MACD加速向上",
+      "股价在均线上方",
+      "OBV向上"
+    ],
+    "current_price": 39.22,
+    "price_change": 0.0111,
+    "volume_ratio": 0.8114175999627686,
+    "rsi": 53.372434017595275,
+    "recommendation": "强烈推荐 ⭐⭐⭐⭐⭐",
+    "policy_impact": {
+      "has_policy": false,
+      "score": 0.0,
+      "type": "无政策影响",
+      "policies": []
+    },
+    "sentiment": {
+      "has_sentiment": false,
+      "score": 0.0,
+      "type": "无舆情数据",
+      "details": []
+    },
+    "prediction": {
+      "prediction": "down",
+      "confidence": 0.9978103041648865,
+      "probabilities": [
+        0.9978103041648865,
+        0.002189712831750512
+      ],
+      "signal": "sell"
+    },
+    "month_trend": {
+      "trend": "温和上涨",
+      "change_pct": 2.4020887728459575,
+      "max_price": 39.71,
+      "min_price": 38.3,
+      "volatility": 3.681462140992177
+    }
+  },
+  {
+    "stock_code": "002594",
+    "score": 1.0,
+    "base_score": 1.0,
+    "reasons": [
+      "MACD向上",
+      "短期均线向上",
+      "股价在均线上方"
+    ],
+    "current_price": 96.6,
+    "price_change": -0.009399999999999999,
+    "volume_ratio": 0.7556420534751714,
+    "rsi": 62.818096135721,
+    "recommendation": "强烈推荐 ⭐⭐⭐⭐⭐",
+    "policy_impact": {
+      "has_policy": false,
+      "score": 0.0,
+      "type": "无政策影响",
+      "policies": []
+    },
+    "sentiment": {
+      "has_sentiment": false,
+      "score": 0.0,
+      "type": "无舆情数据",
+      "details": []
+    },
+    "prediction": {
+      "prediction": "down",
+      "confidence": 0.9969745874404907,
+      "probabilities": [
+        0.9969745874404907,
+        0.0030254581943154335
+      ],
+      "signal": "sell"
+    },
+    "month_trend": {
+      "trend": "强势上涨",
+      "change_pct": 10.564266910838949,
+      "max_price": 97.52,
+      "min_price": 87.37,
+      "volatility": 11.617259929037417
+    }
+  },
+  {
+    "stock_code": "000858",
+    "score": 1.0,
+    "base_score": 1.0,
+    "reasons": [
+      "RSI处于低位(36.7)",
+      "KDJ低位金叉",
+      "股价在均线上方",
+      "OBV向上"
+    ],
+    "current_price": 102.05,
+    "price_change": 0.0052,
+    "volume_ratio": 0.8141792894318662,
+    "rsi": 36.656282450674986,
+    "recommendation": "强烈推荐 ⭐⭐⭐⭐⭐",
+    "policy_impact": {
+      "has_policy": false,
+      "score": 0.0,
+      "type": "无政策影响",
+      "policies": []
+    },
+    "sentiment": {
+      "has_sentiment": false,
+      "score": 0.0,
+      "type": "无舆情数据",
+      "details": []
+    },
+    "prediction": {
+      "prediction": "down",
+      "confidence": 0.996931791305542,
+      "probabilities": [
+        0.996931791305542,
+        0.0030682410579174757
+      ],
+      "signal": "sell"
+    },
+    "month_trend": {
+      "trend": "弱势下跌",
+      "change_pct": -4.875093214019392,
+      "max_price": 108.89,
+      "min_price": 101.02,
+      "volatility": 7.335943325876217
+    }
+  },
+  {
+    "stock_code": "601888",
+    "score": 1.0,
+    "base_score": 1.0,
+    "reasons": [
+      "KDJ低位金叉"
+    ],
+    "current_price": 75.4,
+    "price_change": 0.004,
+    "volume_ratio": 0.7386210505927974,
+    "rsi": 10.350654837346909,
+    "recommendation": "强烈推荐 ⭐⭐⭐⭐⭐",
+    "policy_impact": {
+      "has_policy": false,
+      "score": 0.0,
+      "type": "无政策影响",
+      "policies": []
+    },
+    "sentiment": {
+      "has_sentiment": false,
+      "score": 0.0,
+      "type": "无舆情数据",
+      "details": []
+    },
+    "prediction": {
+      "prediction": "down",
+      "confidence": 0.9179175496101379,
+      "probabilities": [
+        0.9179175496101379,
+        0.08208250254392624
+      ],
+      "signal": "sell"
+    },
+    "month_trend": {
+      "trend": "弱势下跌",
+      "change_pct": -17.685589519650645,
+      "max_price": 97.1,
+      "min_price": 75.1,
+      "volatility": 24.017467248908297
+    }
+  },
+  {
+    "stock_code": "600519",
+    "score": 1.0,
+    "base_score": 1.0,
+    "reasons": [
+      "RSI严重超卖(21.8)",
+      "KDJ低位金叉",
+      "中期均线向上",
+      "股价在均线上方",
+      "OBV向上"
+    ],
+    "current_price": 1401.88,
+    "price_change": 0.0034999999999999996,
+    "volume_ratio": 0.7253992847927137,
+    "rsi": 21.782573940847456,
+    "recommendation": "强烈推荐 ⭐⭐⭐⭐⭐",
+    "policy_impact": {
+      "has_policy": false,
+      "score": 0.0,
+      "type": "无政策影响",
+      "policies": []
+    },
+    "sentiment": {
+      "has_sentiment": false,
+      "score": 0.0,
+      "type": "无舆情数据",
+      "details": []
+    },
+    "prediction": {
+      "prediction": "down",
+      "confidence": 0.9093415141105652,
+      "probabilities": [
+        0.9093415141105652,
+        0.0906585305929184
+      ],
+      "signal": "sell"
+    },
+    "month_trend": {
+      "trend": "弱势下跌",
+      "change_pct": -4.952132997043904,
+      "max_price": 1555.0,
+      "min_price": 1397.0,
+      "volatility": 10.712445420768583
+    }
+  },
+  {
+    "stock_code": "000001",
+    "score": 1.0,
+    "base_score": 1.0,
+    "reasons": [
+      "RSI处于低位(37.7)",
+      "MACD向上",
+      "MACD加速向上",
+      "股价在均线上方",
+      "OBV向上",
+      "MACD金叉"
+    ],
+    "current_price": 10.81,
+    "price_change": 0.0046,
+    "volume_ratio": 1.0116836742010624,
+    "rsi": 37.70491803278695,
+    "recommendation": "强烈推荐 ⭐⭐⭐⭐⭐",
+    "policy_impact": {
+      "has_policy": false,
+      "score": 0.0,
+      "type": "无政策影响",
+      "policies": []
+    },
+    "sentiment": {
+      "has_sentiment": false,
+      "score": 0.0,
+      "type": "无舆情数据",
+      "details": []
+    },
+    "prediction": {
+      "prediction": "up",
+      "confidence": 0.8755596280097961,
+      "probabilities": [
+        0.12444039434194565,
+        0.8755596280097961
+      ],
+      "signal": "buy"
+    },
+    "month_trend": {
+      "trend": "震荡整理",
+      "change_pct": -0.27675276752766936,
+      "max_price": 11.09,
+      "min_price": 10.71,
+      "volatility": 3.505535055350544
+    }
+  }
+]

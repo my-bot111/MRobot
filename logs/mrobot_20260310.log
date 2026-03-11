@@ -1,0 +1,139 @@
+2026-03-10 19:31:54.430 | INFO     | __main__:__init__:42 - MRobot初始化完成
+2026-03-10 19:31:54.431 | INFO     | __main__:run:55 - 开始运行，模式: test
+2026-03-10 19:31:54.431 | INFO     | __main__:run_test:181 - ============================================================
+2026-03-10 19:31:54.431 | INFO     | __main__:run_test:182 - 测试模式
+2026-03-10 19:31:54.431 | INFO     | __main__:run_test:183 - ============================================================
+2026-03-10 19:31:54.431 | INFO     | __main__:run_test:186 - 测试数据获取...
+2026-03-10 19:31:54.431 | DEBUG    | src.data_fetcher:get_stock_history:59 - 获取 600519 历史数据: 20251130 - 20260310
+2026-03-10 19:31:54.696 | INFO     | __main__:run_test:211 - 测试完成 ✓
+2026-03-10 19:34:48.165 | INFO     | __main__:run_daily_screening:54 - ============================================================
+2026-03-10 19:34:48.165 | INFO     | __main__:run_daily_screening:55 - MRobot 每日选股开始
+2026-03-10 19:34:48.165 | INFO     | __main__:run_daily_screening:56 - ============================================================
+2026-03-10 19:34:48.165 | INFO     | __main__:run_daily_screening:63 - 股票池: ['600519', '000858', '002594']
+2026-03-10 19:34:48.166 | INFO     | __main__:run_daily_screening:66 - 获取行情数据...
+2026-03-10 19:34:48.166 | DEBUG    | src.data_fetcher:get_stock_history:59 - 获取 600519 历史数据: 20260109 - 20260310
+2026-03-10 19:34:48.287 | WARNING  | src.data_fetcher:batch_fetch_history:133 - 股票 600519 数据获取失败
+2026-03-10 19:34:48.287 | DEBUG    | src.data_fetcher:get_stock_history:59 - 获取 000858 历史数据: 20260109 - 20260310
+2026-03-10 19:34:48.416 | WARNING  | src.data_fetcher:batch_fetch_history:133 - 股票 000858 数据获取失败
+2026-03-10 19:34:48.417 | DEBUG    | src.data_fetcher:get_stock_history:59 - 获取 002594 历史数据: 20260109 - 20260310
+2026-03-10 19:34:48.510 | WARNING  | src.data_fetcher:batch_fetch_history:133 - 股票 002594 数据获取失败
+2026-03-10 19:34:48.510 | INFO     | __main__:run_daily_screening:71 - 成功获取 0 只股票数据
+2026-03-10 19:34:48.511 | ERROR    | __main__:run_daily_screening:74 - 没有获取到任何股票数据
+2026-03-10 19:37:22.990 | INFO     | __main__:main:52 - ============================================================
+2026-03-10 19:37:22.991 | INFO     | __main__:main:53 - MRobot 每日选股
+2026-03-10 19:37:22.991 | INFO     | __main__:main:54 - ============================================================
+2026-03-10 19:37:22.991 | INFO     | __main__:main:58 - 股票池: ['600519', '000858', '002594']
+2026-03-10 19:37:22.991 | INFO     | __main__:main:61 - 获取数据...
+2026-03-10 19:37:22.996 | DEBUG    | src.mock_data_fetcher:get_stock_history:90 - 生成 600519 模拟数据: 60 行
+2026-03-10 19:37:22.999 | DEBUG    | src.mock_data_fetcher:get_stock_history:90 - 生成 000858 模拟数据: 60 行
+2026-03-10 19:37:23.003 | DEBUG    | src.mock_data_fetcher:get_stock_history:90 - 生成 002594 模拟数据: 60 行
+2026-03-10 19:37:23.003 | INFO     | __main__:main:66 - 成功获取 3 只股票数据
+2026-03-10 19:37:23.003 | INFO     | __main__:main:73 - 计算技术指标...
+2026-03-10 19:37:23.029 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 47
+2026-03-10 19:37:23.055 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 47
+2026-03-10 19:37:23.081 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 47
+2026-03-10 19:37:23.081 | INFO     | __main__:main:78 - 筛选股票...
+2026-03-10 19:37:23.085 | INFO     | __main__:main:80 - 筛选出 0 只推荐股票
+2026-03-10 19:37:23.085 | INFO     | __main__:main:110 - 运行完成 ✓
+2026-03-10 19:37:23.086 | INFO     | __main__:main:128 - 消息已保存: data/messages_20260310_193723.txt
+2026-03-10 19:50:47.008 | INFO     | __main__:main:46 - ============================================================
+2026-03-10 19:50:47.008 | INFO     | __main__:main:47 - MRobot 每日选股（真实数据）
+2026-03-10 19:50:47.008 | INFO     | __main__:main:48 - ============================================================
+2026-03-10 19:50:47.008 | INFO     | __main__:main:52 - 股票池: ['600519', '000858', '002594']
+2026-03-10 19:50:47.008 | INFO     | __main__:main:55 - 获取真实行情数据...
+2026-03-10 19:50:47.009 | INFO     | src.real_data_fetcher:batch_fetch_history:165 - 获取股票 600519...
+2026-03-10 19:50:47.009 | DEBUG    | src.real_data_fetcher:get_stock_history:57 - 获取 600519 历史数据: 20251110 - 20260310
+2026-03-10 19:50:47.140 | DEBUG    | src.real_data_fetcher:get_stock_history:91 - 成功获取 600519 数据: 79 行
+2026-03-10 19:50:47.140 | INFO     | src.real_data_fetcher:batch_fetch_history:165 - 获取股票 000858...
+2026-03-10 19:50:47.140 | DEBUG    | src.real_data_fetcher:get_stock_history:57 - 获取 000858 历史数据: 20251110 - 20260310
+2026-03-10 19:50:47.295 | DEBUG    | src.real_data_fetcher:get_stock_history:91 - 成功获取 000858 数据: 79 行
+2026-03-10 19:50:47.295 | INFO     | src.real_data_fetcher:batch_fetch_history:165 - 获取股票 002594...
+2026-03-10 19:50:47.295 | DEBUG    | src.real_data_fetcher:get_stock_history:57 - 获取 002594 历史数据: 20251110 - 20260310
+2026-03-10 19:50:47.563 | DEBUG    | src.real_data_fetcher:get_stock_history:91 - 成功获取 002594 数据: 79 行
+2026-03-10 19:50:47.563 | INFO     | __main__:main:60 - 成功获取 3 只股票数据
+2026-03-10 19:50:47.563 | INFO     | __main__:main:68 -   600519: 79 行数据, 最新价 1401.88
+2026-03-10 19:50:47.563 | INFO     | __main__:main:68 -   000858: 79 行数据, 最新价 102.05
+2026-03-10 19:50:47.563 | INFO     | __main__:main:68 -   002594: 79 行数据, 最新价 96.60
+2026-03-10 19:50:47.563 | INFO     | __main__:main:71 - 计算技术指标...
+2026-03-10 19:50:47.601 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 19:50:47.601 | INFO     | __main__:main:74 -   600519 技术指标计算完成
+2026-03-10 19:50:47.631 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 19:50:47.631 | INFO     | __main__:main:74 -   000858 技术指标计算完成
+2026-03-10 19:50:47.660 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 19:50:47.660 | INFO     | __main__:main:74 -   002594 技术指标计算完成
+2026-03-10 19:50:47.660 | INFO     | __main__:main:77 - 筛选股票...
+2026-03-10 19:50:47.663 | INFO     | __main__:main:79 - 筛选出 1 只推荐股票
+2026-03-10 19:50:47.664 | INFO     | __main__:main:107 - 推荐结果已保存: data/recommendations_20260310.json
+2026-03-10 19:50:47.664 | INFO     | __main__:main:109 - 运行完成 ✓
+2026-03-10 19:50:47.664 | INFO     | __main__:main:127 - 消息已保存: data/messages_20260310_195047.txt
+2026-03-10 20:08:52.499 | INFO     | __main__:main:46 - ============================================================
+2026-03-10 20:08:52.499 | INFO     | __main__:main:47 - MRobot 每日选股（真实数据）
+2026-03-10 20:08:52.499 | INFO     | __main__:main:48 - ============================================================
+2026-03-10 20:08:52.500 | INFO     | __main__:main:52 - 股票池: ['600519', '000858', '002594']
+2026-03-10 20:08:52.500 | INFO     | __main__:main:55 - 获取真实行情数据...
+2026-03-10 20:08:52.500 | INFO     | src.real_data_fetcher:batch_fetch_history:165 - 获取股票 600519...
+2026-03-10 20:08:52.500 | DEBUG    | src.real_data_fetcher:get_stock_history:57 - 获取 600519 历史数据: 20251110 - 20260310
+2026-03-10 20:08:53.016 | DEBUG    | src.real_data_fetcher:get_stock_history:91 - 成功获取 600519 数据: 79 行
+2026-03-10 20:08:53.016 | INFO     | src.real_data_fetcher:batch_fetch_history:165 - 获取股票 000858...
+2026-03-10 20:08:53.016 | DEBUG    | src.real_data_fetcher:get_stock_history:57 - 获取 000858 历史数据: 20251110 - 20260310
+2026-03-10 20:08:53.179 | DEBUG    | src.real_data_fetcher:get_stock_history:91 - 成功获取 000858 数据: 79 行
+2026-03-10 20:08:53.179 | INFO     | src.real_data_fetcher:batch_fetch_history:165 - 获取股票 002594...
+2026-03-10 20:08:53.179 | DEBUG    | src.real_data_fetcher:get_stock_history:57 - 获取 002594 历史数据: 20251110 - 20260310
+2026-03-10 20:08:53.428 | DEBUG    | src.real_data_fetcher:get_stock_history:91 - 成功获取 002594 数据: 79 行
+2026-03-10 20:08:53.428 | INFO     | __main__:main:60 - 成功获取 3 只股票数据
+2026-03-10 20:08:53.428 | INFO     | __main__:main:68 -   600519: 79 行数据, 最新价 1401.88
+2026-03-10 20:08:53.429 | INFO     | __main__:main:68 -   000858: 79 行数据, 最新价 102.05
+2026-03-10 20:08:53.429 | INFO     | __main__:main:68 -   002594: 79 行数据, 最新价 96.60
+2026-03-10 20:08:53.429 | INFO     | __main__:main:71 - 计算技术指标...
+2026-03-10 20:08:53.467 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 20:08:53.467 | INFO     | __main__:main:74 -   600519 技术指标计算完成
+2026-03-10 20:08:53.499 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 20:08:53.499 | INFO     | __main__:main:74 -   000858 技术指标计算完成
+2026-03-10 20:08:53.527 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 20:08:53.527 | INFO     | __main__:main:74 -   002594 技术指标计算完成
+2026-03-10 20:08:53.527 | INFO     | __main__:main:77 - 筛选股票...
+2026-03-10 20:08:53.531 | INFO     | __main__:main:79 - 筛选出 1 只推荐股票
+2026-03-10 20:08:53.531 | INFO     | __main__:main:107 - 推荐结果已保存: data/recommendations_20260310.json
+2026-03-10 20:08:53.531 | INFO     | __main__:main:109 - 运行完成 ✓
+2026-03-10 20:08:53.531 | INFO     | __main__:main:127 - 消息已保存: data/messages_20260310_200853.txt
+2026-03-10 20:12:31.190 | INFO     | __main__:main:50 - ============================================================
+2026-03-10 20:12:31.190 | INFO     | __main__:main:51 - MRobot 每日选股（真实数据，增强版）
+2026-03-10 20:12:31.190 | INFO     | __main__:main:52 - ============================================================
+2026-03-10 20:12:31.190 | INFO     | __main__:main:56 - 股票池: ['600519', '000858', '002594']
+2026-03-10 20:12:31.190 | INFO     | __main__:main:59 - 获取真实行情数据...
+2026-03-10 20:12:31.191 | INFO     | src.real_data_fetcher:batch_fetch_history:165 - 获取股票 600519...
+2026-03-10 20:12:31.191 | DEBUG    | src.real_data_fetcher:get_stock_history:57 - 获取 600519 历史数据: 20251110 - 20260310
+2026-03-10 20:12:31.428 | DEBUG    | src.real_data_fetcher:get_stock_history:91 - 成功获取 600519 数据: 79 行
+2026-03-10 20:12:31.428 | INFO     | src.real_data_fetcher:batch_fetch_history:165 - 获取股票 000858...
+2026-03-10 20:12:31.429 | DEBUG    | src.real_data_fetcher:get_stock_history:57 - 获取 000858 历史数据: 20251110 - 20260310
+2026-03-10 20:12:31.523 | DEBUG    | src.real_data_fetcher:get_stock_history:91 - 成功获取 000858 数据: 79 行
+2026-03-10 20:12:31.523 | INFO     | src.real_data_fetcher:batch_fetch_history:165 - 获取股票 002594...
+2026-03-10 20:12:31.523 | DEBUG    | src.real_data_fetcher:get_stock_history:57 - 获取 002594 历史数据: 20251110 - 20260310
+2026-03-10 20:12:31.652 | DEBUG    | src.real_data_fetcher:get_stock_history:91 - 成功获取 002594 数据: 79 行
+2026-03-10 20:12:31.652 | INFO     | __main__:main:64 - 成功获取 3 只股票数据
+2026-03-10 20:12:31.652 | INFO     | __main__:main:72 -   600519: 79 行数据, 最新价 1401.88
+2026-03-10 20:12:31.652 | INFO     | __main__:main:72 -   000858: 79 行数据, 最新价 102.05
+2026-03-10 20:12:31.653 | INFO     | __main__:main:72 -   002594: 79 行数据, 最新价 96.60
+2026-03-10 20:12:31.653 | INFO     | __main__:main:75 - 计算技术指标...
+2026-03-10 20:12:31.686 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 20:12:31.686 | INFO     | __main__:main:78 -   600519 技术指标计算完成
+2026-03-10 20:12:31.714 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 20:12:31.715 | INFO     | __main__:main:78 -   000858 技术指标计算完成
+2026-03-10 20:12:31.743 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 20:12:31.743 | INFO     | __main__:main:78 -   002594 技术指标计算完成
+2026-03-10 20:12:31.743 | INFO     | __main__:main:81 - 筛选股票...
+2026-03-10 20:12:31.746 | INFO     | __main__:main:83 - 筛选出 1 只推荐股票
+2026-03-10 20:12:31.747 | INFO     | __main__:main:95 -   002594 一月趋势: 强势上涨
+2026-03-10 20:12:31.747 | INFO     | __main__:main:98 -   002594 训练预测模型...
+2026-03-10 20:12:31.765 | INFO     | src.predictor:train:210 - 使用22个特征进行训练
+2026-03-10 20:12:31.767 | INFO     | src.predictor:create_model:155 - 创建sklearn GradientBoosting模型
+2026-03-10 20:12:31.767 | INFO     | src.predictor:train:228 - 开始训练...
+2026-03-10 20:12:31.931 | INFO     | src.predictor:train:230 - 训练完成
+2026-03-10 20:12:32.567 | INFO     | src.predictor:train:240 - 准确率: 0.7273
+2026-03-10 20:12:32.567 | INFO     | src.predictor:train:241 - 交叉验证均值: 0.4444
+2026-03-10 20:12:32.574 | INFO     | src.predictor:save_model:311 - 模型已保存: models/002594_model.pkl
+2026-03-10 20:12:32.574 | INFO     | __main__:main:106 -   002594 预测未来走势...
+2026-03-10 20:12:32.595 | INFO     | __main__:main:111 -   002594 预测: down, 置信度: 19.36%
+2026-03-10 20:12:32.595 | INFO     | __main__:main:143 - 推荐结果已保存: data/recommendations_20260310.json
+2026-03-10 20:12:32.596 | INFO     | __main__:main:145 - 运行完成 ✓
+2026-03-10 20:12:32.596 | INFO     | __main__:main:163 - 消息已保存: data/messages_20260310_201232.txt

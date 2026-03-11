@@ -1,0 +1,205 @@
+2026-03-10 21:21:25.448 | INFO     | src.enhanced_predictor:__init__:70 - 增强版预测器初始化 - 模型类型: transformer, 政策因素: True
+2026-03-10 21:21:25.448 | INFO     | __main__:main:93 - ============================================================
+2026-03-10 21:21:25.448 | INFO     | __main__:main:94 - MRobot 每日选股 V4增强版
+2026-03-10 21:21:25.448 | INFO     | __main__:main:95 - 半年数据 + 1月预测 + 政策因素 + 价格过滤
+2026-03-10 21:21:25.448 | INFO     | __main__:main:96 - ============================================================
+2026-03-10 21:21:25.449 | INFO     | __main__:main:101 - 股票池: ['600519', '000858', '002594', '600036', '000001', '300750', '002475', '601888', '000651', '300015'] (共10只)
+2026-03-10 21:21:25.449 | INFO     | __main__:main:104 - 获取真实行情数据（需要200天）...
+2026-03-10 21:21:25.449 | INFO     | src.real_data_fetcher:batch_fetch_history:171 - 获取股票 600519...
+2026-03-10 21:21:25.449 | DEBUG    | src.real_data_fetcher:get_stock_history:63 - 获取 600519 历史数据: 20241205 - 20260310
+2026-03-10 21:21:25.655 | DEBUG    | src.real_data_fetcher:get_stock_history:97 - 成功获取 600519 数据: 303 行
+2026-03-10 21:21:25.655 | INFO     | src.real_data_fetcher:batch_fetch_history:171 - 获取股票 000858...
+2026-03-10 21:21:25.656 | DEBUG    | src.real_data_fetcher:get_stock_history:63 - 获取 000858 历史数据: 20241205 - 20260310
+2026-03-10 21:21:25.777 | DEBUG    | src.real_data_fetcher:get_stock_history:97 - 成功获取 000858 数据: 303 行
+2026-03-10 21:21:25.777 | INFO     | src.real_data_fetcher:batch_fetch_history:171 - 获取股票 002594...
+2026-03-10 21:21:25.778 | DEBUG    | src.real_data_fetcher:get_stock_history:63 - 获取 002594 历史数据: 20241205 - 20260310
+2026-03-10 21:21:25.912 | DEBUG    | src.real_data_fetcher:get_stock_history:97 - 成功获取 002594 数据: 303 行
+2026-03-10 21:21:25.912 | INFO     | src.real_data_fetcher:batch_fetch_history:171 - 获取股票 600036...
+2026-03-10 21:21:25.912 | DEBUG    | src.real_data_fetcher:get_stock_history:63 - 获取 600036 历史数据: 20241205 - 20260310
+2026-03-10 21:21:26.111 | DEBUG    | src.real_data_fetcher:get_stock_history:97 - 成功获取 600036 数据: 303 行
+2026-03-10 21:21:26.111 | INFO     | src.real_data_fetcher:batch_fetch_history:171 - 获取股票 000001...
+2026-03-10 21:21:26.111 | DEBUG    | src.real_data_fetcher:get_stock_history:63 - 获取 000001 历史数据: 20241205 - 20260310
+2026-03-10 21:21:26.211 | DEBUG    | src.real_data_fetcher:get_stock_history:97 - 成功获取 000001 数据: 303 行
+2026-03-10 21:21:26.211 | INFO     | src.real_data_fetcher:batch_fetch_history:171 - 获取股票 300750...
+2026-03-10 21:21:26.211 | DEBUG    | src.real_data_fetcher:get_stock_history:63 - 获取 300750 历史数据: 20241205 - 20260310
+2026-03-10 21:21:26.343 | DEBUG    | src.real_data_fetcher:get_stock_history:97 - 成功获取 300750 数据: 303 行
+2026-03-10 21:21:26.343 | INFO     | src.real_data_fetcher:batch_fetch_history:171 - 获取股票 002475...
+2026-03-10 21:21:26.344 | DEBUG    | src.real_data_fetcher:get_stock_history:63 - 获取 002475 历史数据: 20241205 - 20260310
+2026-03-10 21:21:26.626 | DEBUG    | src.real_data_fetcher:get_stock_history:97 - 成功获取 002475 数据: 303 行
+2026-03-10 21:21:26.626 | INFO     | src.real_data_fetcher:batch_fetch_history:171 - 获取股票 601888...
+2026-03-10 21:21:26.626 | DEBUG    | src.real_data_fetcher:get_stock_history:63 - 获取 601888 历史数据: 20241205 - 20260310
+2026-03-10 21:21:26.762 | DEBUG    | src.real_data_fetcher:get_stock_history:97 - 成功获取 601888 数据: 303 行
+2026-03-10 21:21:26.762 | INFO     | src.real_data_fetcher:batch_fetch_history:171 - 获取股票 000651...
+2026-03-10 21:21:26.762 | DEBUG    | src.real_data_fetcher:get_stock_history:63 - 获取 000651 历史数据: 20241205 - 20260310
+2026-03-10 21:21:26.864 | DEBUG    | src.real_data_fetcher:get_stock_history:97 - 成功获取 000651 数据: 303 行
+2026-03-10 21:21:26.864 | INFO     | src.real_data_fetcher:batch_fetch_history:171 - 获取股票 300015...
+2026-03-10 21:21:26.865 | DEBUG    | src.real_data_fetcher:get_stock_history:63 - 获取 300015 历史数据: 20241205 - 20260310
+2026-03-10 21:21:26.969 | DEBUG    | src.real_data_fetcher:get_stock_history:97 - 成功获取 300015 数据: 303 行
+2026-03-10 21:21:26.969 | INFO     | __main__:main:109 - 成功获取 10 只股票数据
+2026-03-10 21:21:26.969 | INFO     | __main__:main:117 -   600519: 303 行数据, 最新价 1401.88
+2026-03-10 21:21:26.970 | INFO     | __main__:main:117 -   000858: 303 行数据, 最新价 102.05
+2026-03-10 21:21:26.970 | INFO     | __main__:main:117 -   002594: 303 行数据, 最新价 96.60
+2026-03-10 21:21:26.970 | INFO     | __main__:main:117 -   600036: 303 行数据, 最新价 39.22
+2026-03-10 21:21:26.970 | INFO     | __main__:main:117 -   000001: 303 行数据, 最新价 10.81
+2026-03-10 21:21:26.970 | INFO     | __main__:main:117 -   300750: 303 行数据, 最新价 376.30
+2026-03-10 21:21:26.971 | INFO     | __main__:main:117 -   002475: 303 行数据, 最新价 49.39
+2026-03-10 21:21:26.971 | INFO     | __main__:main:117 -   601888: 303 行数据, 最新价 75.40
+2026-03-10 21:21:26.971 | INFO     | __main__:main:117 -   000651: 303 行数据, 最新价 37.74
+2026-03-10 21:21:26.971 | INFO     | __main__:main:117 -   300015: 303 行数据, 最新价 10.34
+2026-03-10 21:21:26.971 | INFO     | __main__:main:120 - 计算技术指标...
+2026-03-10 21:21:27.083 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 21:21:27.083 | INFO     | __main__:main:123 -   600519 技术指标计算完成
+2026-03-10 21:21:27.179 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 21:21:27.179 | INFO     | __main__:main:123 -   000858 技术指标计算完成
+2026-03-10 21:21:27.273 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 21:21:27.273 | INFO     | __main__:main:123 -   002594 技术指标计算完成
+2026-03-10 21:21:27.370 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 21:21:27.370 | INFO     | __main__:main:123 -   600036 技术指标计算完成
+2026-03-10 21:21:27.471 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 21:21:27.472 | INFO     | __main__:main:123 -   000001 技术指标计算完成
+2026-03-10 21:21:27.580 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 21:21:27.580 | INFO     | __main__:main:123 -   300750 技术指标计算完成
+2026-03-10 21:21:27.678 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 21:21:27.679 | INFO     | __main__:main:123 -   002475 技术指标计算完成
+2026-03-10 21:21:27.772 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 21:21:27.772 | INFO     | __main__:main:123 -   601888 技术指标计算完成
+2026-03-10 21:21:27.868 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 21:21:27.868 | INFO     | __main__:main:123 -   000651 技术指标计算完成
+2026-03-10 21:21:27.963 | DEBUG    | src.indicators:calculate_all:44 - 计算完成，指标列数: 41
+2026-03-10 21:21:27.964 | INFO     | __main__:main:123 -   300015 技术指标计算完成
+2026-03-10 21:21:27.964 | INFO     | __main__:main:126 - 训练增强版预测模型（180天输入+20天预测+政策因素）...
+2026-03-10 21:21:27.964 | INFO     | __main__:main:132 -   训练 600519 模型...
+2026-03-10 21:21:27.991 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:21:27.992 | INFO     | src.enhanced_predictor:train:309 - 使用37个特征进行训练
+2026-03-10 21:21:27.995 | INFO     | src.enhanced_predictor:create_model:232 - 创建sklearn GradientBoosting模型
+2026-03-10 21:21:27.995 | INFO     | src.enhanced_predictor:train:374 - 开始训练（半年输入+1月预测+政策因素）...
+2026-03-10 21:21:29.049 | INFO     | src.enhanced_predictor:train:376 - 训练完成
+2026-03-10 21:21:33.413 | INFO     | src.enhanced_predictor:train:386 - 准确率: 0.5918
+2026-03-10 21:21:33.413 | INFO     | src.enhanced_predictor:train:387 - 交叉验证均值: 0.7691
+2026-03-10 21:21:33.423 | INFO     | src.enhanced_predictor:save_model:495 - 增强版模型已保存: models/600519_enhanced_model.pkl
+2026-03-10 21:21:33.423 | INFO     | __main__:main:150 -   预测 600519 未来20天走势...
+2026-03-10 21:21:33.450 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:21:33.453 | INFO     | __main__:main:159 -   600519 预测: down, 置信度: 0.00%
+2026-03-10 21:21:33.453 | INFO     | __main__:main:132 -   训练 000858 模型...
+2026-03-10 21:21:33.477 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:21:33.477 | INFO     | src.enhanced_predictor:train:309 - 使用37个特征进行训练
+2026-03-10 21:21:33.480 | INFO     | src.enhanced_predictor:create_model:232 - 创建sklearn GradientBoosting模型
+2026-03-10 21:21:33.480 | INFO     | src.enhanced_predictor:train:374 - 开始训练（半年输入+1月预测+政策因素）...
+2026-03-10 21:21:34.604 | INFO     | src.enhanced_predictor:train:376 - 训练完成
+2026-03-10 21:21:39.207 | INFO     | src.enhanced_predictor:train:386 - 准确率: 0.6939
+2026-03-10 21:21:39.207 | INFO     | src.enhanced_predictor:train:387 - 交叉验证均值: 0.7152
+2026-03-10 21:21:39.217 | INFO     | src.enhanced_predictor:save_model:495 - 增强版模型已保存: models/000858_enhanced_model.pkl
+2026-03-10 21:21:39.217 | INFO     | __main__:main:150 -   预测 000858 未来20天走势...
+2026-03-10 21:21:39.241 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:21:39.244 | INFO     | __main__:main:159 -   000858 预测: down, 置信度: 0.00%
+2026-03-10 21:21:39.244 | INFO     | __main__:main:132 -   训练 002594 模型...
+2026-03-10 21:21:39.266 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:21:39.266 | INFO     | src.enhanced_predictor:train:309 - 使用37个特征进行训练
+2026-03-10 21:21:39.269 | INFO     | src.enhanced_predictor:create_model:232 - 创建sklearn GradientBoosting模型
+2026-03-10 21:21:39.269 | INFO     | src.enhanced_predictor:train:374 - 开始训练（半年输入+1月预测+政策因素）...
+2026-03-10 21:21:40.349 | INFO     | src.enhanced_predictor:train:376 - 训练完成
+2026-03-10 21:21:44.881 | INFO     | src.enhanced_predictor:train:386 - 准确率: 0.9184
+2026-03-10 21:21:44.881 | INFO     | src.enhanced_predictor:train:387 - 交叉验证均值: 0.7463
+2026-03-10 21:21:44.892 | INFO     | src.enhanced_predictor:save_model:495 - 增强版模型已保存: models/002594_enhanced_model.pkl
+2026-03-10 21:21:44.892 | INFO     | __main__:main:150 -   预测 002594 未来20天走势...
+2026-03-10 21:21:44.921 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:21:44.924 | INFO     | __main__:main:159 -   002594 预测: down, 置信度: 0.00%
+2026-03-10 21:21:44.925 | INFO     | __main__:main:132 -   训练 600036 模型...
+2026-03-10 21:21:44.948 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:21:44.948 | INFO     | src.enhanced_predictor:train:309 - 使用37个特征进行训练
+2026-03-10 21:21:44.951 | INFO     | src.enhanced_predictor:create_model:232 - 创建sklearn GradientBoosting模型
+2026-03-10 21:21:44.952 | INFO     | src.enhanced_predictor:train:374 - 开始训练（半年输入+1月预测+政策因素）...
+2026-03-10 21:21:46.140 | INFO     | src.enhanced_predictor:train:376 - 训练完成
+2026-03-10 21:21:51.205 | INFO     | src.enhanced_predictor:train:386 - 准确率: 0.5510
+2026-03-10 21:21:51.205 | INFO     | src.enhanced_predictor:train:387 - 交叉验证均值: 0.6499
+2026-03-10 21:21:51.217 | INFO     | src.enhanced_predictor:save_model:495 - 增强版模型已保存: models/600036_enhanced_model.pkl
+2026-03-10 21:21:51.218 | INFO     | __main__:main:150 -   预测 600036 未来20天走势...
+2026-03-10 21:21:51.244 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:21:51.248 | INFO     | __main__:main:159 -   600036 预测: down, 置信度: 2.08%
+2026-03-10 21:21:51.248 | INFO     | __main__:main:132 -   训练 000001 模型...
+2026-03-10 21:21:51.275 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:21:51.275 | INFO     | src.enhanced_predictor:train:309 - 使用37个特征进行训练
+2026-03-10 21:21:51.278 | INFO     | src.enhanced_predictor:create_model:232 - 创建sklearn GradientBoosting模型
+2026-03-10 21:21:51.278 | INFO     | src.enhanced_predictor:train:374 - 开始训练（半年输入+1月预测+政策因素）...
+2026-03-10 21:21:52.498 | INFO     | src.enhanced_predictor:train:376 - 训练完成
+2026-03-10 21:21:57.565 | INFO     | src.enhanced_predictor:train:386 - 准确率: 0.6327
+2026-03-10 21:21:57.565 | INFO     | src.enhanced_predictor:train:387 - 交叉验证均值: 0.6030
+2026-03-10 21:21:57.579 | INFO     | src.enhanced_predictor:save_model:495 - 增强版模型已保存: models/000001_enhanced_model.pkl
+2026-03-10 21:21:57.579 | INFO     | __main__:main:150 -   预测 000001 未来20天走势...
+2026-03-10 21:21:57.607 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:21:57.611 | INFO     | __main__:main:159 -   000001 预测: up, 置信度: 84.77%
+2026-03-10 21:21:57.611 | INFO     | __main__:main:132 -   训练 300750 模型...
+2026-03-10 21:21:57.641 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:21:57.641 | INFO     | src.enhanced_predictor:train:309 - 使用37个特征进行训练
+2026-03-10 21:21:57.644 | INFO     | src.enhanced_predictor:create_model:232 - 创建sklearn GradientBoosting模型
+2026-03-10 21:21:57.644 | INFO     | src.enhanced_predictor:train:374 - 开始训练（半年输入+1月预测+政策因素）...
+2026-03-10 21:21:58.839 | INFO     | src.enhanced_predictor:train:376 - 训练完成
+2026-03-10 21:22:04.142 | INFO     | src.enhanced_predictor:train:386 - 准确率: 0.7755
+2026-03-10 21:22:04.142 | INFO     | src.enhanced_predictor:train:387 - 交叉验证均值: 0.4219
+2026-03-10 21:22:04.151 | INFO     | src.enhanced_predictor:save_model:495 - 增强版模型已保存: models/300750_enhanced_model.pkl
+2026-03-10 21:22:04.151 | INFO     | __main__:main:150 -   预测 300750 未来20天走势...
+2026-03-10 21:22:04.181 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:22:04.185 | INFO     | __main__:main:159 -   300750 预测: down, 置信度: 0.05%
+2026-03-10 21:22:04.185 | INFO     | __main__:main:132 -   训练 002475 模型...
+2026-03-10 21:22:04.209 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 223
+2026-03-10 21:22:04.209 | INFO     | src.enhanced_predictor:train:309 - 使用37个特征进行训练
+2026-03-10 21:22:04.212 | INFO     | src.enhanced_predictor:create_model:232 - 创建sklearn GradientBoosting模型
+2026-03-10 21:22:04.212 | INFO     | src.enhanced_predictor:train:374 - 开始训练（半年输入+1月预测+政策因素）...
+2026-03-10 21:22:05.367 | INFO     | src.enhanced_predictor:train:376 - 训练完成
+2026-03-10 21:22:10.342 | INFO     | src.enhanced_predictor:train:386 - 准确率: 0.9778
+2026-03-10 21:22:10.342 | INFO     | src.enhanced_predictor:train:387 - 交叉验证均值: 0.4390
+2026-03-10 21:22:10.352 | INFO     | src.enhanced_predictor:save_model:495 - 增强版模型已保存: models/002475_enhanced_model.pkl
+2026-03-10 21:22:10.352 | INFO     | __main__:main:150 -   预测 002475 未来20天走势...
+2026-03-10 21:22:10.383 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 223
+2026-03-10 21:22:10.387 | INFO     | __main__:main:159 -   002475 预测: down, 置信度: 1.79%
+2026-03-10 21:22:10.387 | INFO     | __main__:main:132 -   训练 601888 模型...
+2026-03-10 21:22:10.412 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:22:10.412 | INFO     | src.enhanced_predictor:train:309 - 使用37个特征进行训练
+2026-03-10 21:22:10.414 | INFO     | src.enhanced_predictor:create_model:232 - 创建sklearn GradientBoosting模型
+2026-03-10 21:22:10.415 | INFO     | src.enhanced_predictor:train:374 - 开始训练（半年输入+1月预测+政策因素）...
+2026-03-10 21:22:11.695 | INFO     | src.enhanced_predictor:train:376 - 训练完成
+2026-03-10 21:22:17.040 | INFO     | src.enhanced_predictor:train:386 - 准确率: 0.4082
+2026-03-10 21:22:17.040 | INFO     | src.enhanced_predictor:train:387 - 交叉验证均值: 0.3919
+2026-03-10 21:22:17.050 | INFO     | src.enhanced_predictor:save_model:495 - 增强版模型已保存: models/601888_enhanced_model.pkl
+2026-03-10 21:22:17.050 | INFO     | __main__:main:150 -   预测 601888 未来20天走势...
+2026-03-10 21:22:17.075 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:22:17.078 | INFO     | __main__:main:159 -   601888 预测: up, 置信度: 98.68%
+2026-03-10 21:22:17.079 | INFO     | __main__:main:132 -   训练 000651 模型...
+2026-03-10 21:22:17.102 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:22:17.103 | INFO     | src.enhanced_predictor:train:309 - 使用37个特征进行训练
+2026-03-10 21:22:17.105 | INFO     | src.enhanced_predictor:create_model:232 - 创建sklearn GradientBoosting模型
+2026-03-10 21:22:17.105 | INFO     | src.enhanced_predictor:train:374 - 开始训练（半年输入+1月预测+政策因素）...
+2026-03-10 21:22:18.220 | INFO     | src.enhanced_predictor:train:376 - 训练完成
+2026-03-10 21:22:22.269 | INFO     | src.enhanced_predictor:train:386 - 准确率: 1.0000
+2026-03-10 21:22:22.269 | INFO     | src.enhanced_predictor:train:387 - 交叉验证均值: 0.6812
+2026-03-10 21:22:22.277 | INFO     | src.enhanced_predictor:save_model:495 - 增强版模型已保存: models/000651_enhanced_model.pkl
+2026-03-10 21:22:22.277 | INFO     | __main__:main:150 -   预测 000651 未来20天走势...
+2026-03-10 21:22:22.295 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:22:22.297 | INFO     | __main__:main:159 -   000651 预测: down, 置信度: 0.01%
+2026-03-10 21:22:22.297 | INFO     | __main__:main:132 -   训练 300015 模型...
+2026-03-10 21:22:22.314 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:22:22.315 | INFO     | src.enhanced_predictor:train:309 - 使用37个特征进行训练
+2026-03-10 21:22:22.316 | INFO     | src.enhanced_predictor:create_model:232 - 创建sklearn GradientBoosting模型
+2026-03-10 21:22:22.316 | INFO     | src.enhanced_predictor:train:374 - 开始训练（半年输入+1月预测+政策因素）...
+2026-03-10 21:22:23.070 | INFO     | src.enhanced_predictor:train:376 - 训练完成
+2026-03-10 21:22:26.254 | INFO     | src.enhanced_predictor:train:386 - 准确率: 0.9388
+2026-03-10 21:22:26.254 | INFO     | src.enhanced_predictor:train:387 - 交叉验证均值: 0.6471
+2026-03-10 21:22:26.260 | INFO     | src.enhanced_predictor:save_model:495 - 增强版模型已保存: models/300015_enhanced_model.pkl
+2026-03-10 21:22:26.260 | INFO     | __main__:main:150 -   预测 300015 未来20天走势...
+2026-03-10 21:22:26.278 | DEBUG    | src.enhanced_predictor:prepare_features:210 - 准备特征完成，数据量: 243
+2026-03-10 21:22:26.280 | INFO     | __main__:main:159 -   300015 预测: down, 置信度: 0.00%
+2026-03-10 21:22:26.280 | INFO     | __main__:main:168 - 筛选股票（增强版）...
+2026-03-10 21:22:26.281 | INFO     | src.screener_enhanced:screen_stocks:56 - 股票 600519 价格 1401.88 元，超过限制 30.00 元，跳过
+2026-03-10 21:22:26.281 | INFO     | src.screener_enhanced:screen_stocks:56 - 股票 000858 价格 102.05 元，超过限制 30.00 元，跳过
+2026-03-10 21:22:26.281 | INFO     | src.screener_enhanced:screen_stocks:56 - 股票 002594 价格 96.60 元，超过限制 30.00 元，跳过
+2026-03-10 21:22:26.281 | INFO     | src.screener_enhanced:screen_stocks:56 - 股票 600036 价格 39.22 元，超过限制 30.00 元，跳过
+2026-03-10 21:22:26.283 | INFO     | src.screener_enhanced:screen_stocks:56 - 股票 300750 价格 376.30 元，超过限制 30.00 元，跳过
+2026-03-10 21:22:26.283 | INFO     | src.screener_enhanced:screen_stocks:56 - 股票 002475 价格 49.39 元，超过限制 30.00 元，跳过
+2026-03-10 21:22:26.284 | INFO     | src.screener_enhanced:screen_stocks:56 - 股票 601888 价格 75.40 元，超过限制 30.00 元，跳过
+2026-03-10 21:22:26.284 | INFO     | src.screener_enhanced:screen_stocks:56 - 股票 000651 价格 37.74 元，超过限制 30.00 元，跳过
+2026-03-10 21:22:26.286 | INFO     | __main__:main:170 - 筛选出 2 只推荐股票
+2026-03-10 21:22:26.286 | INFO     | __main__:main:182 -   000001 一月趋势: 震荡整理
+2026-03-10 21:22:26.287 | INFO     | __main__:main:182 -   300015 一月趋势: 弱势下跌
+2026-03-10 21:22:26.288 | INFO     | __main__:main:221 - 推荐结果已保存: data/recommendations_v4_20260310.json
+2026-03-10 21:22:26.288 | INFO     | __main__:main:223 - 运行完成 ✓
+2026-03-10 21:22:26.288 | INFO     | __main__:main:241 - 消息已保存: data/messages_v4_20260310_212226.txt

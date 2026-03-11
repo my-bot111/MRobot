@@ -1,0 +1,29 @@
+[
+  {
+    "stock_code": "002594",
+    "score": 0.3,
+    "reasons": [
+      "MACD向上",
+      "短期均线向上",
+      "股价贴近均线支撑",
+      "布林带开口（波动加大）"
+    ],
+    "current_price": 96.6,
+    "price_change": -0.009433962264150962,
+    "volume_ratio": 0.7556420534751714,
+    "rsi": 62.818096135721,
+    "recommendation": "观望",
+    "month_trend": {
+      "trend": "强势上涨",
+      "change_pct": 10.564266910838949,
+      "max_price": 97.52,
+      "min_price": 87.37,
+      "volatility": 11.617259929037417
+    },
+    "prediction": {
+      "prediction": "down",
+      "confidence": 0.1935867800210123,
+      "signal": "hold"
+    }
+  }
+]

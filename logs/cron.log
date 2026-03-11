@@ -1,0 +1,21 @@
+/bin/sh: /usr/local/bin/python3: No such file or directory
+Traceback (most recent call last):
+  File "/Users/mac/git/mrobot/main.py", line 11, in <module>
+    from loguru import logger
+ModuleNotFoundError: No module named 'loguru'
+Traceback (most recent call last):
+  File "/Users/mac/git/mrobot/main.py", line 11, in <module>
+    from loguru import logger
+ModuleNotFoundError: No module named 'loguru'
+Traceback (most recent call last):
+  File "/Users/mac/git/mrobot/main.py", line 11, in <module>
+    from loguru import logger
+ModuleNotFoundError: No module named 'loguru'
+Traceback (most recent call last):
+  File "/Users/mac/git/mrobot/main.py", line 11, in <module>
+    from loguru import logger
+ModuleNotFoundError: No module named 'loguru'
+Traceback (most recent call last):
+  File "/Users/mac/git/mrobot/main.py", line 11, in <module>
+    from loguru import logger
+ModuleNotFoundError: No module named 'loguru'

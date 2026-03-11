@@ -1,0 +1,46 @@
+2026-02-16 17:22:09.550 | INFO     | __main__:__init__:42 - MRobot初始化完成
+2026-02-16 17:22:09.550 | INFO     | __main__:run:55 - 开始运行，模式: test
+2026-02-16 17:22:09.550 | INFO     | __main__:run_test:181 - ============================================================
+2026-02-16 17:22:09.550 | INFO     | __main__:run_test:182 - 测试模式
+2026-02-16 17:22:09.550 | INFO     | __main__:run_test:183 - ============================================================
+2026-02-16 17:22:09.550 | INFO     | __main__:run_test:186 - 测试数据获取...
+2026-02-16 17:22:09.550 | DEBUG    | src.data_fetcher:get_stock_history:59 - 获取 600519 历史数据: 20251108 - 20260216
+2026-02-16 17:22:09.687 | INFO     | __main__:run_test:211 - 测试完成 ✓
+2026-02-16 17:22:42.790 | INFO     | __main__:__init__:42 - MRobot初始化完成
+2026-02-16 17:22:42.790 | INFO     | __main__:run:55 - 开始运行，模式: daily
+2026-02-16 17:22:42.790 | INFO     | __main__:run_daily_screening:70 - ============================================================
+2026-02-16 17:22:42.790 | INFO     | __main__:run_daily_screening:71 - 开始每日选股
+2026-02-16 17:22:42.791 | INFO     | __main__:run_daily_screening:72 - ============================================================
+2026-02-16 17:22:42.791 | INFO     | __main__:run_daily_screening:76 - 股票池数量: 3
+2026-02-16 17:22:42.791 | INFO     | __main__:run_daily_screening:79 - 开始获取行情数据...
+2026-02-16 17:22:42.791 | DEBUG    | src.data_fetcher:get_stock_history:59 - 获取 600519 历史数据: 20251218 - 20260216
+2026-02-16 17:22:42.906 | WARNING  | src.data_fetcher:batch_fetch_history:133 - 股票 600519 数据获取失败
+2026-02-16 17:22:42.906 | DEBUG    | src.data_fetcher:get_stock_history:59 - 获取 000858 历史数据: 20251218 - 20260216
+2026-02-16 17:22:42.996 | WARNING  | src.data_fetcher:batch_fetch_history:133 - 股票 000858 数据获取失败
+2026-02-16 17:22:42.996 | DEBUG    | src.data_fetcher:get_stock_history:59 - 获取 002594 历史数据: 20251218 - 20260216
+2026-02-16 17:22:43.106 | WARNING  | src.data_fetcher:batch_fetch_history:133 - 股票 002594 数据获取失败
+2026-02-16 17:22:43.107 | INFO     | __main__:run_daily_screening:84 - 成功获取 0 只股票数据
+2026-02-16 17:22:43.107 | INFO     | __main__:run_daily_screening:87 - 计算技术指标...
+2026-02-16 17:22:43.107 | INFO     | __main__:run_daily_screening:92 - 筛选股票...
+2026-02-16 17:22:43.107 | INFO     | __main__:run_daily_screening:94 - 筛选出 0 只推荐股票
+2026-02-16 17:22:43.107 | INFO     | __main__:run_daily_screening:100 - 没有符合条件的股票
+2026-02-16 17:22:43.107 | INFO     | __main__:run_daily_screening:118 - 每日选股完成
+2026-02-16 17:28:28.485 | INFO     | __main__:__init__:42 - MRobot初始化完成
+2026-02-16 17:28:28.485 | INFO     | __main__:run:55 - 开始运行，模式: daily
+2026-02-16 17:28:28.485 | INFO     | __main__:run_daily_screening:70 - ============================================================
+2026-02-16 17:28:28.485 | INFO     | __main__:run_daily_screening:71 - 开始每日选股
+2026-02-16 17:28:28.485 | INFO     | __main__:run_daily_screening:72 - ============================================================
+2026-02-16 17:28:28.485 | INFO     | __main__:run_daily_screening:76 - 股票池数量: 3
+2026-02-16 17:28:28.485 | INFO     | __main__:run_daily_screening:79 - 开始获取行情数据...
+2026-02-16 17:28:28.485 | DEBUG    | src.data_fetcher:get_stock_history:59 - 获取 600519 历史数据: 20251218 - 20260216
+2026-02-16 17:28:28.610 | WARNING  | src.data_fetcher:batch_fetch_history:133 - 股票 600519 数据获取失败
+2026-02-16 17:28:28.610 | DEBUG    | src.data_fetcher:get_stock_history:59 - 获取 000858 历史数据: 20251218 - 20260216
+2026-02-16 17:28:28.747 | WARNING  | src.data_fetcher:batch_fetch_history:133 - 股票 000858 数据获取失败
+2026-02-16 17:28:28.747 | DEBUG    | src.data_fetcher:get_stock_history:59 - 获取 002594 历史数据: 20251218 - 20260216
+2026-02-16 17:28:28.880 | WARNING  | src.data_fetcher:batch_fetch_history:133 - 股票 002594 数据获取失败
+2026-02-16 17:28:28.880 | INFO     | __main__:run_daily_screening:84 - 成功获取 0 只股票数据
+2026-02-16 17:28:28.880 | INFO     | __main__:run_daily_screening:87 - 计算技术指标...
+2026-02-16 17:28:28.880 | INFO     | __main__:run_daily_screening:92 - 筛选股票...
+2026-02-16 17:28:28.880 | INFO     | __main__:run_daily_screening:94 - 筛选出 0 只推荐股票
+2026-02-16 17:28:28.881 | INFO     | __main__:run_daily_screening:100 - 没有符合条件的股票
+2026-02-16 17:28:28.881 | INFO     | __main__:run_daily_screening:118 - 每日选股完成
